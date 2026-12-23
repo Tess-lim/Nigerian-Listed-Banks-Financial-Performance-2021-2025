@@ -33,4 +33,4 @@ Correlation between loan-to-deposit ratio and NPL ratio.
 
 ## Author
 
-Teslim Makinde — Statistics graduate, University of Ibadan. Part of a data science × finance portfolio.
+Teslim Makinde — Statistics graduate, University of Ibadan. 
