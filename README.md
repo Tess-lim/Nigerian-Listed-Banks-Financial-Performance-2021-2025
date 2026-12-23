@@ -1,6 +1,6 @@
 # Nigerian Listed Banks: Profitability, Efficiency & Risk Scorecard (2021–2025)
 
-An Excel-based comparative analysis of five Nigerian listed banking groups — GTCO, Zenith Bank, Access Holdings, UBA, and First HoldCo — over 2021–2025, asking: **which banks are most profitable and efficient, and where is risk concentrating?**
+An Excel-based comparative analysis of five selected Nigerian listed banking groups ( GTCO, Zenith Bank, Access Holdings, UBA, and First HoldCo) over the years; 2021–2025, asking: **which banks are most profitable and efficient, and where is risk concentrating?**
 
 ## Data
 
@@ -33,4 +33,4 @@ Correlation between loan-to-deposit ratio and NPL ratio.
 
 ## Author
 
-Teslim Makinde — Statistics graduate, University of Ibadan. Part of a data science × finance portfolio.
+Teslim Makinde — Statistics graduate, University of Ibadan.
